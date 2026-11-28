@@ -2770,3 +2770,8 @@ html[dir="rtl"] .home-category-nav__all svg { transform: scaleX(-1); }
 @media (max-width: 380px) {
   .home-category-nav__track a { min-height: 34px; padding-inline: 11px; font-size: 0.69rem; }
 }
+
+
+@media (max-width: 820px) {
+  .home-category-nav__label { grid-column: 1; grid-row: 1; }
+}
