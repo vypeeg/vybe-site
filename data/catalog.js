@@ -7964,7 +7964,7 @@ window.VYBE_CATALOG = {
       "en": "FERRARI",
       "tagAr": "سيارات، بي ام دبليو، مرسيدس، فيراري، لامبورجيني، بوسترات سيارات",
       "tagEn": "Cars, BMW, Mercedes, Ferrari, Lamborghini, Automotive ",
-      "img": "images/c21.png",
+      "img": "images/c19.png",
       "descAr": "عبّر عن شغفك بعالم السيارات مع تصميمات فنية مستوحاة من أشهر السيارات والعلامات العالمية. الاختيار المثالي لعشاق السيارات والديكورات العصرية.",
       "descEn": "Celebrate automotive passion with premium car-inspired wall art. Featuring iconic automotive designs and striking details, perfect for car enthusiasts and modern spaces.",
       "colorsAr": "",
