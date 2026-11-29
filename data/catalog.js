@@ -2852,7 +2852,7 @@ window.VYBE_CATALOG = {
     },
     {
       "id": "gaming-6",
-      "cat": "singer",
+      "cat": "gaming",
       "ar": "KRATOS",
       "en": "KRATOS",
       "tagAr": "ديكور جيمينج",
