@@ -47,6 +47,10 @@
         <label class="field"><span>Instagram username</span><input id="setInstagram" type="text" dir="ltr" placeholder=""></label>
         <label class="field"><span>Google Sheet Webhook</span><input id="setSheetWebhook" type="text" dir="ltr" placeholder="https://script.google.com/.../exec"></label>
       </div>
+      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <button class="btn btn--ghost btn--sm" id="testWebhookBtn" type="button">اختبار رابط جوجل</button>
+        <span class="muted small">الرابط لازم يكون رابط نشر (Web app) وينتهي بـ <code dir="ltr">/exec</code> — مش <code dir="ltr">/dev</code> — والصلاحية Anyone. إشعار الموبايل (إيميل / تيليجرام) بييجي من سكربت جوجل نفسه، مش من هنا.</span>
+      </div>
       <h3 class="sub-head">المقاسات والأسعار</h3>
       <p class="muted small">اختار المقاسات اللي عايزها تظهر في الموقع. المقاس اللي مش متفعّل (أو سعره صفر) بيختفي من الموقع كله. السعر هنا هو السعر العام بعد الخصم، وتقدر تحط سعر خاص لكل منتج من كارت المنتج.</p>
       <div class="table-wrap">
@@ -78,7 +82,7 @@
         <h2>الطلبات (من جوجل شيت)</h2>
         <button class="btn btn--ghost btn--sm" id="loadOrdersBtn" type="button">تحميل الطلبات</button>
       </div>
-      <p class="muted small" id="ordersHint">حط رابط الـ Webhook في الإعدادات، وانشر سكربت جوجل كـ Web app، وبعدين اضغط تحميل الطلبات.</p>
+      <p class="muted small" id="ordersHint">حط رابط الـ Webhook في الإعدادات، اضغط «اختبار رابط جوجل» الأول، وبعدين «تحميل الطلبات». الطلبات الجديدة بتتسجل تلقائياً من الموقع، ولو عاوز رسالة على موبايلك فعّل الإشعار في سكربت جوجل (OWNER_EMAIL / تيليجرام).</p>
       <div class="table-wrap">
         <table class="table" id="ordersTable">
           <thead><tr><th>رقم الطلب</th><th>العميل</th><th>المحافظة</th><th>الإجمالي</th><th>المقدّم</th><th>الحالة</th></tr></thead>
