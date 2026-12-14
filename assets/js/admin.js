@@ -463,12 +463,37 @@
     if (!url) { status("حط رابط Google Sheet Webhook في الإعدادات الأول.", "err"); return; }
     status("جاري تحميل الطلبات...");
     jsonp(url, "vybeOrdersCb" + Date.now().toString(36)).then(function (data) {
+      if (data && data.ok === false) { status("جوجل رد بخطأ: " + (data.error || "غير معروف") + " — شوف سكربت جوجل.", "err"); return; }
       renderOrders((data && data.orders) || []);
       status("تم تحميل الطلبات.", "ok");
     }).catch(function (e) { status("فشل تحميل الطلبات: " + e.message, "err"); });
   }
 
   $("loadOrdersBtn").addEventListener("click", loadOrders);
+
+  /* ---------- اختبار رابط جوجل ---------- */
+  function hookProblem(hook) {
+    if (!hook) return "لسه مفيش رابط. حط رابط نشر الـ Web app من جوجل (بينتهي بـ /exec) الأول.";
+    if (/\/dev(\?|$)/.test(hook)) return "الرابط ده بينتهي بـ /dev — ده رابط تجربة محتاج تسجيل دخول ومش بيشتغل مع العملاء. انشر كـ Web app وانسخ رابط /exec.";
+    if (!/^https:\/\/script\.google\.com\//.test(hook)) return "ده مش رابط Google Apps Script صالح. انسخ رابط النشر اللي بيبدأ بـ https://script.google.com/macros/s/.../exec";
+    if (!/\/exec(\?|$)/.test(hook)) return "الرابط لازم ينتهي بـ /exec. لو جبت الرابط من صفحة النشر غلط، اعمل Deploy ← New deployment وانسخ رابط exec URL الجديد.";
+    return "";
+  }
+
+  var testBtn = $("testWebhookBtn");
+  if (testBtn) testBtn.addEventListener("click", function () {
+    readSettings();
+    var hook = String(state.settings.sheetWebhook || "").trim();
+    var problem = hookProblem(hook);
+    if (problem) { status(problem, "err"); return; }
+    status("جاري اختبار الرابط...");
+    jsonp(hookUrl("ping"), "vybePingCb" + Date.now().toString(36)).then(function (data) {
+      if (data && data.ok) status("الرابط شغال ✅ جوجل رد بنجاح. الشيت المرتبط: " + (data.sheet || "—") + " — انسخ الرابط واضغط «حفظ ونشر».", "ok");
+      else status("جوجل رد بخطأ: " + ((data && data.error) || "رد غير متوقع") + " — شوف إن السكربت مربوط بشيت وإن النشر «Anyone».", "err");
+    }).catch(function () {
+      status("فشل الاتصال بالرابط. غالباً النشر مش «Anyone» أو دي نسخة قديمة. اعمل في Apps Script: Deploy ← New deployment ← Web app ← Execute as: Me ← Who has access: Anyone، وانسخ رابط /exec الجديد.", "err");
+    });
+  });
   document.addEventListener("change", function (e) {
     var el = e.target;
     if (!el || !el.hasAttribute || !el.hasAttribute("data-order-status")) return;

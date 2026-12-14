@@ -112,7 +112,7 @@
 
       "products.eyebrow": "كل المنتجات",
       "products.title": "بوسترات، نيون، وبراويز ثلاثية.",
-      "products.lead": "اختار التصنيف، حدد المقاس، والسعر بيتحدث فورًا. الشحن يُحسب حسب المحافظة ويُأكد على واتساب.",
+      "products.lead": "اختار التصنيف، حدد المقاس، والسعر بيتحدث فورًا. الشحن يُحسب حسب المحافظة ويظهر في السلة.",
 
       "about.eyebrow": "عن VYBE",
       "about.title": "فن يليق بحكايتك.",
@@ -214,7 +214,7 @@
       "sizes.eyebrow": "03 — المقاسات",
       "sizes.title": "مقاسان. إطار واحد يليق.",
       "sizes.lead": "الأشكال مرسومة بالنسبة الحقيقية بين المقاسات، وكل سعر شامل الإطار.",
-      "sizes.note1": "الشحن يُحسب حسب المحافظة ويُأكد على واتساب.",
+      "sizes.note1": "الشحن يُحسب حسب المحافظة ويظهر في السلة.",
       "sizes.note2": "مقدّم الشحن فودافون كاش.",
       "sizes.popular": "الأكثر طلبًا",
       "sizes.desc1": "للمكتب، الرف، أو جانب السرير.",
@@ -252,8 +252,8 @@
       "order.1d": "من التصاميم الجاهزة أو من صورتك الخاصة.",
       "order.2t": "اكتب بياناتك",
       "order.2d": "الاسم، الموبايل، المحافظة، والعنوان بالتفصيل.",
-      "order.3t": "أرسل على واتساب",
-      "order.3d": "نأكد السعر مع الشحن، ومقدّم الشحن بفودافون كاش والباقي كاش عند الاستلام.",
+      "order.3t": "أكد الطلب",
+      "order.3d": "الطلب بيتسجل على الموقع، ومقدّم الشحن بفودافون كاش والباقي كاش عند الاستلام.",
 
       "faq.eyebrow": "06 — أسئلة",
       "faq.title": "كل اللي محتاج تعرفه.",
@@ -262,15 +262,15 @@
       "faq.contactText": "كلمنا ونرد عليك في أسرع وقت.",
       "faq.contactBtn": "تواصل على واتساب",
       "faq.q1": "هل يوجد عربون؟",
-      "faq.a1": "لا. مقدّم الشحن بس فودافون كاش، والباقي كاش عند الاستلام.",
+      "faq.a1": "في الدفع عند الاستلام بتحوّل الشحن بس مقدّمًا على فودافون كاش، والباقي كاش لما تستلم. وتقدر كمان تدفع المبلغ كله فودافون كاش.",
       "faq.q2": "الشحن بيوصل لكل المحافظات؟",
-      "faq.a2": "نعم، لـ27 محافظة. تكلفة الشحن تُحسب حسب المحافظة وتُبلغك قبل تأكيد الطلب.",
+      "faq.a2": "نعم، لـ27 محافظة. تكلفة الشحن تُحسب حسب المحافظة وتظهر في السلة قبل تأكيد الطلب.",
       "faq.q3": "إزاي أختار المقاس المناسب؟",
       "faq.a3": "20×30 للمكتب والرف، و30×40 للحيطة العادية أو التصميم اللي فيه تفاصيل وكتابة أكتر.",
       "faq.q4": "ينفع أطلب تصميم مخصوص؟",
       "faq.a4": "أكيد. ابعتلنا الفكرة أو الصورة على واتساب، والسعر يحدد حسب التصميم.",
       "faq.q5": "الصورة اللي برفعها بتتحفظ؟",
-      "faq.a5": "لا. معاينة الصورة تتم على جهازك فقط. بعد إرسال الطلب، ابعت الصورة في نفس محادثة واتساب.",
+      "faq.a5": "لا. معاينة الصورة تتم على جهازك فقط. لو طلبت صورتك الخاصة، ابعتها لنا على واتساب بعد تأكيد الطلب ومعاها رقم الطلب.",
       "faq.q6": "اللوحة بتوصل جاهزة للتعليق؟",
       "faq.a6": "نعم، الإطار مركب واللوحة جاهزة للتعليق.",
 
@@ -300,9 +300,9 @@
       "cart.subtotal": "إجمالي المنتجات",
       "cart.shipping": "الشحن",
       "cart.grandTotal": "الإجمالي",
-      "cart.deposit": "المقدّم (الشحن)",
+      "cart.deposit": "تحويل فودافون كاش",
       "cart.remaining": "الباقي عند الاستلام",
-      "cart.shipNote": "المقدّم = تكلفة الشحن بس، والباقي كاش عند الاستلام.",
+      "cart.shipNote": "في الدفع عند الاستلام بتحوّل الشحن مقدّمًا، والباقي كاش لما تستلم.",
       "cart.formTitle": "بيانات التوصيل",
       "cart.name": "الاسم",
       "cart.phone": "رقم الموبايل",
@@ -314,10 +314,12 @@
       "cart.delivery": "طريقة الاستلام",
       "cart.deliveryHome": "شحن للمنزل",
       "cart.deliveryPickup": "استلام من القاهرة",
-      "cart.payment": "دفع المقدّم",
-      "cart.payVodafone": "فودافون كاش (الشحن)",
+      "cart.payment": "طريقة الدفع",
+      "cart.payCod": "الدفع عند الاستلام",
+      "cart.payHintFull": "بعد تأكيد الطلب حوّل المبلغ كله على فودافون كاش 01006935540.",
+      "cart.payVodafone": "فودافون كاش (المبلغ كله)",
       "cart.payInstapay": "إنستاباي (قريبًا)",
-      "cart.payHint": "حوّل المقدّم لفودافون كاش 01006935540 بعد مراجعة الطلب، والباقي كاش عند الاستلام.",
+      "cart.payHint": "بعد تأكيد الطلب حوّل الشحن بس على فودافون كاش 01006935540، وباقي المبلغ كاش عند الاستلام.",
       "cart.errName": "اكتب اسمك.",
       "cart.errPhone": "اكتب رقم موبايل مصري صحيح (11 رقم).",
       "cart.errGov": "اختر المحافظة.",
@@ -325,8 +327,16 @@
       "cart.errAddr": "اكتب العنوان.",
       "cart.review": "راجع الطلب",
       "cart.clear": "تفريغ السلة",
-      "cart.readyTitle": "طلبك جاهز للإرسال.",
-      "cart.readyHint": "افتح واتساب وابعت الرسالة. لو طلبت صورتك الخاصة، ابعتها في نفس المحادثة.",
+      "cart.readyTitle": "راجع طلبك وأكده.",
+      "cart.readyHint": "اتأكد من البيانات وبعدين اضغط تأكيد الطلب.",
+      "cart.confirm": "تأكيد الطلب",
+      "cart.sending": "جاري إرسال الطلب...",
+      "cart.failed": "الطلب متسجلش. اتأكد من النت وجرّب تاني، أو ابعته على واتساب.",
+      "cart.doneTitle": "تم استلام طلبك.",
+      "cart.doneText": "حوّل المبلغ ده على فودافون كاش 01006935540 واحتفظ برقم الطلب. هنتواصل معاك لتأكيده.",
+      "cart.donePhoto": "فاضل تبعت لنا صورتك على واتساب عشان نطبعها.",
+      "cart.sendPhoto": "ابعت الصورة على واتساب",
+      "cart.doneBtn": "تمام",
       "cart.openWa": "أرسل الطلب على واتساب",
       "cart.copy": "نسخ الرسالة",
       "cart.back": "تعديل الطلب",
@@ -346,7 +356,7 @@
       "msg.total": "إجمالي المنتجات",
       "msg.shipping": "الشحن",
       "msg.grandTotal": "الإجمالي",
-      "msg.deposit": "المقدّم (فودافون كاش)",
+      "msg.deposit": "تحويل فودافون كاش",
       "msg.remaining": "الباقي (كاش عند الاستلام)",
       "msg.orderId": "رقم الطلب",
       "msg.name": "الاسم",
@@ -417,7 +427,7 @@
 
       "products.eyebrow": "All products",
       "products.title": "Posters, neon and triptychs.",
-      "products.lead": "Pick a category, choose a size, and the price updates instantly. Shipping is calculated by governorate and confirmed on WhatsApp.",
+      "products.lead": "Pick a category, choose a size, and the price updates instantly. Shipping is calculated by governorate and shown in the cart.",
 
       "about.eyebrow": "About VYBE",
       "about.title": "Art that fits your story.",
@@ -519,7 +529,7 @@
       "sizes.eyebrow": "03 — Sizes",
       "sizes.title": "Two sizes. One frame that fits.",
       "sizes.lead": "The frames are drawn in their real proportions, and every price includes the frame.",
-      "sizes.note1": "Shipping is calculated by governorate and confirmed on WhatsApp.",
+      "sizes.note1": "Shipping is calculated by governorate and shown in the cart.",
       "sizes.note2": "Shipping deposit by Vodafone Cash.",
       "sizes.popular": "Most popular",
       "sizes.desc1": "For a desk, a shelf, or beside the bed.",
@@ -557,8 +567,8 @@
       "order.1d": "From the collection or from your own photo.",
       "order.2t": "Enter your details",
       "order.2d": "Name, mobile, governorate, and full address.",
-      "order.3t": "Send on WhatsApp",
-      "order.3d": "We confirm the price with shipping: deposit by Vodafone Cash, the rest cash on delivery.",
+      "order.3t": "Confirm your order",
+      "order.3d": "Your order is placed on the website: shipping deposit by Vodafone Cash, the rest cash on delivery.",
 
       "faq.eyebrow": "06 — FAQ",
       "faq.title": "Everything you need to know.",
@@ -567,15 +577,15 @@
       "faq.contactText": "Message us and we'll reply as soon as we can.",
       "faq.contactBtn": "Chat on WhatsApp",
       "faq.q1": "Is there a deposit?",
-      "faq.a1": "No. Only the shipping deposit goes to Vodafone Cash; the rest is cash on delivery.",
+      "faq.a1": "With cash on delivery you only transfer the shipping fee in advance by Vodafone Cash and pay the rest on arrival. You can also pay the full amount by Vodafone Cash.",
       "faq.q2": "Do you ship to every governorate?",
-      "faq.a2": "Yes, all 27 governorates. Shipping is calculated by governorate and confirmed before we finalise the order.",
+      "faq.a2": "Yes, all 27 governorates. Shipping is calculated by governorate and shown in the cart before you confirm.",
       "faq.q3": "How do I choose a size?",
       "faq.a3": "20×30 for a desk or shelf, and 30×40 for a regular wall or a design with more detail and text.",
       "faq.q4": "Can I order a custom design?",
       "faq.a4": "Absolutely. Send us your idea or reference on WhatsApp and we'll price it per design.",
       "faq.q5": "Is my uploaded photo stored?",
-      "faq.a5": "No. The preview happens on your device only. After you send the order, send the photo in the same WhatsApp chat.",
+      "faq.a5": "No. The preview happens on your device only. If you order your own photo, send it to us on WhatsApp with your order number after confirming.",
       "faq.q6": "Does it arrive ready to hang?",
       "faq.a6": "Yes. The frame is fitted and the piece is ready to hang.",
 
@@ -605,9 +615,9 @@
       "cart.subtotal": "Products total",
       "cart.shipping": "Shipping",
       "cart.grandTotal": "Total",
-      "cart.deposit": "Deposit (shipping)",
+      "cart.deposit": "Vodafone Cash transfer",
       "cart.remaining": "Balance on delivery",
-      "cart.shipNote": "The deposit covers shipping only. The rest is cash on delivery.",
+      "cart.shipNote": "With cash on delivery you transfer the shipping fee in advance and pay the rest on arrival.",
       "cart.formTitle": "Delivery details",
       "cart.name": "Name",
       "cart.phone": "Mobile number",
@@ -619,10 +629,12 @@
       "cart.delivery": "Delivery method",
       "cart.deliveryHome": "Home delivery",
       "cart.deliveryPickup": "Pickup in Cairo",
-      "cart.payment": "Deposit payment",
-      "cart.payVodafone": "Vodafone Cash (shipping)",
+      "cart.payment": "Payment method",
+      "cart.payCod": "Cash on delivery",
+      "cart.payHintFull": "After confirming, send the full amount to Vodafone Cash 01006935540.",
+      "cart.payVodafone": "Vodafone Cash (full amount)",
       "cart.payInstapay": "InstaPay (soon)",
-      "cart.payHint": "Send the deposit to Vodafone Cash 01006935540 after reviewing your order. The balance is cash on delivery.",
+      "cart.payHint": "After confirming, send only the shipping fee to Vodafone Cash 01006935540. The rest is cash on delivery.",
       "cart.errName": "Enter your name.",
       "cart.errPhone": "Enter a valid Egyptian mobile number (11 digits).",
       "cart.errGov": "Choose a governorate.",
@@ -630,8 +642,16 @@
       "cart.errAddr": "Enter your address.",
       "cart.review": "Review order",
       "cart.clear": "Clear cart",
-      "cart.readyTitle": "Your order is ready to send.",
-      "cart.readyHint": "Open WhatsApp and send the message. If you ordered your own photo, send it in the same chat.",
+      "cart.readyTitle": "Review and confirm your order.",
+      "cart.readyHint": "Check your details, then confirm the order.",
+      "cart.confirm": "Confirm order",
+      "cart.sending": "Sending your order...",
+      "cart.failed": "The order was not placed. Check your connection and try again, or send it on WhatsApp.",
+      "cart.doneTitle": "We received your order.",
+      "cart.doneText": "Send this amount to Vodafone Cash 01006935540 and keep your order number. We'll contact you to confirm.",
+      "cart.donePhoto": "One more step: send us your photo on WhatsApp so we can print it.",
+      "cart.sendPhoto": "Send photo on WhatsApp",
+      "cart.doneBtn": "Done",
       "cart.openWa": "Send order on WhatsApp",
       "cart.copy": "Copy message",
       "cart.back": "Edit order",
@@ -651,7 +671,7 @@
       "msg.total": "Products total",
       "msg.shipping": "Shipping",
       "msg.grandTotal": "Total",
-      "msg.deposit": "Deposit (Vodafone Cash)",
+      "msg.deposit": "Vodafone Cash transfer",
       "msg.remaining": "Balance (cash on delivery)",
       "msg.orderId": "Order ID",
       "msg.name": "Name",
@@ -680,9 +700,12 @@
     cartOpen: false,
     menuOpen: false,
     step: "cart",
-    form: { name: "", phone: "", gov: "", city: "", addr: "", notes: "", delivery: "home", payment: "vodafone" },
+    form: { name: "", phone: "", gov: "", city: "", addr: "", notes: "", delivery: "home", payment: "cod" },
     orderId: "",
     errors: {},
+    sending: false,
+    sendFailed: false,
+    done: null,
     category: "all",
     search: "",
     priceFilter: "all",
@@ -748,6 +771,9 @@
   }
 
   function grandTotal() { return total() + shippingCost(); }
+  /* فودافون كاش: المبلغ كله يتحوّل. عند الاستلام: الشحن بس يتحوّل مقدّمًا */
+  function payNow() { return S.form.payment === "vodafone" ? grandTotal() : shippingCost(); }
+  function payLater() { return grandTotal() - payNow(); }
   function waNumber() { return String(DATA.settings.whatsapp || "201508016013").replace(/\D/g, ""); }
   function waDisplay() { return DATA.settings.display || ("0" + waNumber().replace(/^20/, "")); }
   function waUrl(text) {
@@ -1348,7 +1374,7 @@
   }
 
   function paymentName(v) {
-    return t(v === "instapay" ? "cart.payInstapay" : "cart.payVodafone");
+    return t(v === "instapay" ? "cart.payInstapay" : (v === "vodafone" ? "cart.payVodafone" : "cart.payCod"));
   }
 
   function cartForm() {
@@ -1373,11 +1399,12 @@
             '<option value="pickup"' + (f.delivery === "pickup" ? " selected" : "") + ">" + esc(t("cart.deliveryPickup")) + "</option>" +
           "</select></label>" +
           '<label class="field"><span>' + esc(t("cart.payment")) + '</span><select name="payment" data-bind="form">' +
-            '<option value="vodafone"' + (f.payment !== "instapay" ? " selected" : "") + ">" + esc(t("cart.payVodafone")) + "</option>" +
+            '<option value="cod"' + (f.payment !== "vodafone" ? " selected" : "") + ">" + esc(t("cart.payCod")) + "</option>" +
+            '<option value="vodafone"' + (f.payment === "vodafone" ? " selected" : "") + ">" + esc(t("cart.payVodafone")) + "</option>" +
             '<option value="instapay" disabled>' + esc(t("cart.payInstapay")) + "</option>" +
           "</select></label>" +
         "</div>" +
-        '<p class="cart-ship-note">' + esc(t("cart.payHint")) + "</p>" +
+        '<p class="cart-ship-note">' + esc(t(f.payment === "vodafone" ? "cart.payHintFull" : "cart.payHint")) + "</p>" +
         '<label class="field"><span>' + esc(t("cart.notes")) + '</span><textarea name="notes" data-bind="form">' + esc(f.notes) + "</textarea></label>" +
       "</form>";
   }
@@ -1399,8 +1426,8 @@
       t("msg.total") + ": " + formatNum(total()) + " " + unit(),
       t("msg.shipping") + ": " + formatNum(shippingCost()) + " " + unit(),
       t("msg.grandTotal") + ": " + formatNum(grandTotal()) + " " + unit(),
-      t("msg.deposit") + ": " + formatNum(shippingCost()) + " " + unit() + " — " + paymentName(f.payment),
-      t("msg.remaining") + ": " + formatNum(total()) + " " + unit(),
+      t("msg.deposit") + ": " + formatNum(payNow()) + " " + unit(),
+      t("msg.remaining") + ": " + formatNum(payLater()) + " " + unit(),
       "",
       t("msg.orderId") + ": " + (S.orderId || "-"),
       t("msg.name") + ": " + f.name,
@@ -1427,7 +1454,18 @@
       "</div>" : "";
 
     var body, foot = "";
-    if (!S.cart.length) {
+    if (S.step === "done" && S.done) {
+      S.done.seen = true;
+      progress = "";
+      body = '<div class="cart-review"><h4 class="cart-review-title" tabindex="-1">' + esc(t("cart.doneTitle")) + "</h4>" +
+        '<p class="cart-review-hint">' + esc(t("msg.orderId")) + ': <b dir="ltr">' + esc(S.done.orderId) + "</b></p>" +
+        '<p class="cart-review-hint">' + esc(t("msg.deposit")) + ": <b>" + formatNum(S.done.deposit) + " " + esc(unit()) + "</b></p>" +
+        '<p class="cart-review-hint">' + esc(t("cart.doneText")) + "</p>" +
+        (S.done.hasPhoto ? '<p class="cart-review-hint"><b>' + esc(t("cart.donePhoto")) + "</b></p>" : "") + "</div>";
+      var photoText = t("cart.custom") + " — " + t("msg.orderId") + ": " + S.done.orderId;
+      foot = (S.done.hasPhoto ? '<a class="btn btn--wa btn--block" href="' + esc(waUrl(photoText)) + '" target="_blank" rel="noopener">' + WA_ICON + esc(t("cart.sendPhoto")) + "</a>" : "") +
+        '<button class="btn btn--accent btn--block" type="button" data-action="close-cart">' + esc(t("cart.doneBtn")) + "</button>";
+    } else if (!S.cart.length) {
       body = '<div class="cart-empty">' + BAG + "<b>" + esc(t("cart.emptyTitle")) + "</b><p>" + esc(t("cart.emptyText")) + "</p>" +
         '<button class="btn btn--accent btn--small" type="button" data-action="browse">' + esc(t("cart.emptyBtn")) + ARROW + "</button></div>";
       foot = '<div class="cart-trust"><span>' + CHECK + esc(t("cart.trust1")) + "</span><span>" + CHECK + esc(t("cart.trust2")) + "</span></div>";
@@ -1436,8 +1474,14 @@
       body = '<div class="cart-review"><h4 class="cart-review-title" tabindex="-1">' + esc(t("cart.readyTitle")) + "</h4>" +
         '<p class="cart-review-hint">' + esc(t("cart.readyHint")) + "</p>" +
         '<div class="cart-preview">' + esc(msg) + "</div></div>";
-      foot = '<a class="btn btn--wa btn--block" href="' + esc(waUrl(msg)) + '" target="_blank" rel="noopener">' + WA_ICON + esc(t("cart.openWa")) + "</a>" +
-        '<button class="btn btn--outline btn--block" type="button" data-action="copy-msg">' + esc(t("cart.copy")) + "</button>" +
+      foot = (S.sendFailed
+          ? '<p class="cart-ship-note" role="alert"><b>' + esc(t("cart.failed")) + "</b></p>"
+          : "") +
+        '<button class="btn btn--accent btn--block" type="button" data-action="confirm"' + (S.sending ? " disabled" : "") + ">" + esc(t(S.sending ? "cart.sending" : "cart.confirm")) + "</button>" +
+        (S.sendFailed
+          ? '<a class="btn btn--wa btn--block" href="' + esc(waUrl(msg)) + '" target="_blank" rel="noopener">' + WA_ICON + esc(t("cart.openWa")) + "</a>" +
+            '<button class="btn btn--outline btn--block" type="button" data-action="copy-msg">' + esc(t("cart.copy")) + "</button>"
+          : "") +
         '<button class="cart-back" type="button" data-action="back">' + esc(t("cart.back")) + "</button>" +
         '<div class="cart-trust"><span>' + CHECK + esc(t("cart.trust1")) + "</span><span>" + CHECK + esc(t("cart.trust2")) + "</span></div>";
     } else {
@@ -1446,11 +1490,11 @@
         '<div class="cart-breakdown">' +
           '<div class="cart-totals cart-totals--sub"><span>' + esc(t("cart.subtotal")) + '</span><b>' + formatNum(total()) + " <small>" + esc(unit()) + "</small></b></div>" +
           '<div class="cart-totals cart-totals--sub"><span>' + esc(t("cart.shipping")) + (S.form.gov ? ' (' + esc(govName(S.form.gov)) + ')' : "") + '</span><b>' + formatNum(shippingCost()) + " <small>" + esc(unit()) + "</small></b></div>" +
-          '<div class="cart-totals cart-totals--sub"><span>' + esc(t("cart.deposit")) + '</span><b>' + formatNum(shippingCost()) + " <small>" + esc(unit()) + "</small></b></div>" +
-          '<div class="cart-totals cart-totals--sub"><span>' + esc(t("cart.remaining")) + '</span><b>' + formatNum(total()) + " <small>" + esc(unit()) + "</small></b></div>" +
+          '<div class="cart-totals cart-totals--sub"><span>' + esc(t("cart.deposit")) + '</span><b>' + formatNum(payNow()) + " <small>" + esc(unit()) + "</small></b></div>" +
+          '<div class="cart-totals cart-totals--sub"><span>' + esc(t("cart.remaining")) + '</span><b>' + formatNum(payLater()) + " <small>" + esc(unit()) + "</small></b></div>" +
         "</div>" +
         '<div class="cart-totals cart-totals--pay"><span>' + esc(t("cart.grandTotal")) + '</span><b>' + formatNum(grandTotal()) + " <small>" + esc(unit()) + "</small></b></div>" +
-        '<p class="cart-ship-note">' + esc(t("cart.shipNote")) + "</p>" +
+        (S.form.payment === "vodafone" ? "" : '<p class="cart-ship-note">' + esc(t("cart.shipNote")) + "</p>") +
         cartForm();
       foot = '<button class="btn btn--accent btn--block" type="button" data-action="review">' + esc(t("cart.review")) + ARROW + "</button>" +
         '<button class="cart-clear" type="button" data-action="clear">' + esc(t("cart.clear")) + "</button>" +
@@ -1471,7 +1515,7 @@
   function openCart() {
     if (S.menuOpen) closeMenu();
     S.cartOpen = true;
-    S.step = "cart";
+    S.step = S.sending ? "ready" : (S.done && !S.done.seen && !S.cart.length ? "done" : "cart");
     S.lastFocus = document.activeElement;
     renderCart();
     var wrap = $("cartWrap");
@@ -1541,13 +1585,70 @@
     return Object.keys(e).length === 0;
   }
 
+  /* جوجل Apps Script مش بيرجع CORS headers، فـ fetch العادي هيفشل حتى لو الطلب وصل.
+     الحل: إرسال POST بـ no-cors (بيوصل فعلاً)، وبعدين التحقق إن الطلب اتكتب في الشيت
+     باستعلام JSONP صغير (action=check). بينجح بس لو الطلب موجود فعلاً في الشيت. */
+  function scriptJsonp(url, timeoutMs) {
+    return new Promise(function (resolve, reject) {
+      var cb = "vybeCheckCb" + Date.now().toString(36) + Math.floor(Math.random() * 1e6).toString(36);
+      var s = document.createElement("script");
+      var done = false;
+      var timer = setTimeout(function () {
+        if (done) return;
+        done = true;
+        s.remove();
+        delete window[cb];
+        reject(new Error("timeout"));
+      }, timeoutMs || 15000);
+      window[cb] = function (data) {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        s.remove();
+        delete window[cb];
+        resolve(data);
+      };
+      s.onerror = function () {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        s.remove();
+        delete window[cb];
+        reject(new Error("jsonp error"));
+      };
+      s.src = url + (url.indexOf("?") < 0 ? "?" : "&") + "callback=" + cb;
+      document.head.appendChild(s);
+    });
+  }
+
+  function hookUrl(hook, qs) {
+    return String(hook).trim() + (String(hook).indexOf("?") < 0 ? "?" : "&") + qs;
+  }
+
+  function waitForOrderOnSheet(hook, orderId) {
+    var deadline = Date.now() + 35000;
+    function attempt() {
+      return scriptJsonp(hookUrl(hook, "action=check&id=" + encodeURIComponent(orderId)), 12000)
+        .then(function (data) { return !!(data && data.found); }, function () { return false; })
+        .then(function (found) {
+          if (found || Date.now() >= deadline) return found;
+          return new Promise(function (res) { setTimeout(res, 2500); }).then(attempt);
+        });
+    }
+    return attempt();
+  }
+
   function sendToSheet() {
-    var hook = DATA.settings && DATA.settings.sheetWebhook;
-    if (!hook) return;
+    var hook = String((DATA.settings && DATA.settings.sheetWebhook) || "").trim();
+    /* لازم رابط نشر /exec. رابط /dev أو رابط الشيت نفسه مش بيشتغل من المتصفح */
+    if (!/^https:\/\/script\.google\.com\/.+\/exec(\?[^\s]*)?$/.test(hook)) {
+      return Promise.reject(new Error("bad webhook url"));
+    }
+    if (!window.fetch) return Promise.reject(new Error("no fetch"));
     var f = S.form;
     var items = S.cart.map(function (item) {
       if (item.type === "custom") {
-        return t("cart.custom") + " | " + SZL[item.size] + " | qty " + item.qty + " | " + formatNum(priceOf(item.size) * item.qty) + " " + unit() + " (photo via WhatsApp)";
+        return t("cart.custom") + " | " + SZL[item.size] + " | qty " + item.qty + " | " + formatNum(priceOf(item.size) * item.qty) + " " + unit() + " (photo via WhatsApp)";  /* الصورة نفسها مش بتترفع */
       }
       var p = posterById(item.pid);
       return (p ? posterName(p) : item.pid) + " | " + SZL[item.size] + " | qty " + item.qty + " | " + formatNum(itemPrice(item) * item.qty) + " " + unit();
@@ -1566,19 +1667,57 @@
       items: items,
       productsTotal: total(),
       shipping: shippingCost(),
-      deposit: shippingCost(),
-      remaining: total(),
+      deposit: payNow(),
+      remaining: payLater(),
       total: grandTotal(),
       status: "new"
     };
-    try {
-      fetch(hook, {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "text/plain;charset=utf-8" },
-        body: JSON.stringify(payload)
-      }).catch(function () {});
-    } catch (e) {}
+    /* no-cors: الرد من جوجل opaque ومش بيتقري، بس الطلب بيتنفذ على السيرفر.
+       من غيرها المتصفح كان بيوقف الرد (CORS) ونعتبر الطلب فشل دايماً. */
+    return fetch(hook, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload),
+      keepalive: true
+    }).then(function () {
+      /* التأكد إن الطلب اتكتب فعلاً، وإلا العميل يرجع لزرار واتساب كبديل آمن */
+      return waitForOrderOnSheet(hook, payload.orderId);
+    }).then(function (found) {
+      if (!found) throw new Error("order not found on sheet");
+    });
+  }
+
+  function confirmOrder() {
+    if (S.sending || !S.cart.length) return;
+    var sent = S.cart.slice();
+    var info = {
+      orderId: S.orderId,
+      deposit: payNow(),
+      hasPhoto: sent.some(function (item) { return item.type === "custom"; })
+    };
+    S.sending = true;
+    S.sendFailed = false;
+    renderCart();
+    sendToSheet().then(function () {
+      S.sending = false;
+      S.done = info;
+      S.cart = S.cart.filter(function (item) { return sent.indexOf(item) < 0; });
+      S.orderId = "";
+      S.form.notes = "";
+      S.step = "done";
+      saveCart();
+      updateCartCount(true);
+      if (!S.cartOpen) return;
+      renderCart();
+      var title = $("cartWrap").querySelector(".cart-review-title");
+      if (title) title.focus();
+    }, function () {
+      S.sending = false;
+      S.sendFailed = true;
+      S.step = "ready";
+      if (S.cartOpen) renderCart();
+    });
   }
 
   function reviewOrder() {
@@ -1597,7 +1736,7 @@
     if (!S.orderId) {
       S.orderId = "VYBE-" + Date.now().toString(36).toUpperCase().slice(-6);
     }
-    sendToSheet();
+    S.sendFailed = false;
     S.step = "ready";
     renderCart();
     var body = $("cartBody");
@@ -1778,6 +1917,8 @@
         pickSize(el.getAttribute("data-size"));
       } else if (action === "add-custom") {
         addCustom();
+      } else if (action === "confirm") {
+        confirmOrder();
       } else if (action === "review") {
         reviewOrder();
       } else if (action === "back") {
@@ -1864,7 +2005,7 @@
       if (el.matches('[data-bind="form"]')) {
         S.form[el.name] = el.value;
         clearError(el.name);
-        if (el.name === "gov" && S.step !== "ready") renderCart();
+        if ((el.name === "gov" || el.name === "payment") && S.step !== "ready") renderCart();
         return;
       }
       if (el.id === "studioFile") handleStudioFile(el);
