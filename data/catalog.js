@@ -46,7 +46,7 @@ window.VYBE_CATALOG = {
       "مطروح": 130
     },
     "shippingDefault": 90,
-    "sheetWebhook": "https://script.google.com/macros/s/AKfycbze9G2oSra38YOBeXaU3y6Jljbe1MIq8jmm_IUwfbLqjbMo7Z_pk6vOdWMaGx6N_LlS/exec",
+    "sheetWebhook": "AKfycbyYVee_4ic-BU4LPih9QBMmq2KaGzpyGZ6J50YsoLzwJob8zE_UfBqidMATX_j6lLcB",
     "sizeEnabled": {
       "10x20": false,
       "15x20": false,
