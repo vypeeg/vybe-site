@@ -83,6 +83,28 @@
       "nav.themeLight": "تبديل الوضع الفاتح",
       "nav.home": "الرئيسية",
       "nav.about": "عن VYBE",
+      "nav.flags": "أعلام",
+      "nav.frames": "براويز",
+      "nav.led": "ليد",
+      "nav.decor": "ديكور",
+      "nav.home-decor": "ديكور",
+      "home.flags.soon": "قريبًا",
+      "home.hub.lead": "VYBE بيت واحد، وقسم لكل ذوق: براويز، أعلام، ليد، وديكور. اختار قسمك وشوف كل اللي فيه.",
+      "home.deptCta": "اختار القسم",
+      "home.depts.eyebrow": "VYBE — الأقسام",
+      "home.depts.title": "اختار قسمك",
+      "home.depts.lead": "كل قسم ليه صفحته ومنتجاته لوحده. اختار القسم اللي بتدوّر عليه.",
+      "home.dept.framesSub": "بوسترات وبراويز حائط جاهزة للتعليق",
+      "dept.switch": "أنت في قسم:",
+      "dept.ready": "جاهز دلوقتي",
+      "dept.soon": "قريبًا",
+      "dept.enter": "ادخل القسم",
+      "dept.frames.desc": "لوحات وبوسترات بإطارات جاهزة للتعليق على الحيطة",
+      "dept.flags.desc": "أعلام قماش بتصاميم مختلفة تدي أي مكان شخصية",
+      "dept.led.desc": "إضاءة ليد ونيون تنوّر أي ركن وتغيّر جو المكان",
+      "dept.decor.desc": "قطع ديكور بتكمل شكل أي مكان",
+      "dept.comingTitle": "القسم ده لسه بيجهّز",
+      "dept.comingText": "بنجهّز منتجات قسم {name}، وأول ما تنزل هتظهر هنا على طول. لحد كده جرّب قسم البراويز الجاهز دلوقتي.",
       "footer.admin": "لوحة الإدارة",
 
       "offers.eyebrow": "عروض الافتتاح",
@@ -104,6 +126,8 @@
       "home.offers.lead": "السعر قبل الخصم والسعر بعده واضحين على كل لوحة.",
       "home.cat.eyebrow": "تصفّح حسب القسم",
       "home.cat.lead": "كل قسم وليه رفّ — اضغط «عرض الكل» تشوف كل تصاميم القسم.",
+      "home.cats.title": "تسوّق حسب الفئة",
+      "home.cats.lead": "اختار الفئة وشوف كل تصاميمها على طول.",
       "home.viewAll": "عرض الكل",
       "home.seeMore": "شوف المزيد",
       "home.showLess": "اعرض أقل",
@@ -164,7 +188,8 @@
       "collection.lead": "كل لوحة تُطبع بإطار جاهز للتعليق. اختر المقاس اللي يناسب مساحتك، والسعر بيتحدث فورًا.",
       "collection.note": "الأسعار شاملة الإطار",
       "collection.all": "الكل",
-      "collection.add": "أضف",
+      "collection.add": "أضف للسلة",
+      "collection.from": "يبدأ من",
       "collection.badge": "إطار جاهز",
       "collection.empty": "لا توجد تصاميم في القسم ده.",
       "collection.ctaTitle": "عندك فكرة مختلفة؟",
@@ -176,6 +201,19 @@
       "products.price200": "200 جنيه",
       "products.price330": "330 جنيه",
       "products.noResults": "مفيش نتايج. جرّب كلمة تانية.",
+      "products.emptyTitle": "مش لاقي اللي بتدوّر عليه؟",
+      "products.reset": "امسح البحث والفلتر",
+      "products.showMore": "عرض المزيد",
+      "quick.view": "نظرة سريعة",
+      "quick.added": "تمت الإضافة للسلة",
+      "products.sortLabel": "رتّب حسب",
+      "products.sortFeatured": "الأبرز",
+      "products.sortNewest": "الأحدث",
+      "products.sortName": "الاسم أ-ي",
+      "products.sortPriceAsc": "السعر: من الأقل",
+      "products.sortPriceDesc": "السعر: من الأعلى",
+      "products.designOne": "تصميم",
+      "products.designMany": "تصاميم",
 
       "studio.eyebrow": "02 — الاستوديو",
       "studio.title": "شوف صورتك على الحائط قبل ما تطلب.",
@@ -399,6 +437,28 @@
       "nav.themeLight": "Toggle light mode",
       "nav.home": "Home",
       "nav.about": "About VYBE",
+      "nav.flags": "Flags",
+      "nav.frames": "Frames",
+      "nav.led": "LED",
+      "nav.decor": "Decor",
+      "nav.home-decor": "Decor",
+      "home.flags.soon": "Coming soon",
+      "home.hub.lead": "One VYBE home, a section for every taste: frames, flags, LED and decor. Pick your section and browse it all.",
+      "home.deptCta": "Choose a section",
+      "home.depts.eyebrow": "VYBE — Departments",
+      "home.depts.title": "Choose your section",
+      "home.depts.lead": "Every section has its own page and products. Pick the one you're looking for.",
+      "home.dept.framesSub": "Posters and framed wall art, ready to hang",
+      "dept.switch": "You are in:",
+      "dept.ready": "Available now",
+      "dept.soon": "Coming soon",
+      "dept.enter": "Enter section",
+      "dept.frames.desc": "Framed posters and wall art, ready to hang",
+      "dept.flags.desc": "Fabric flags in different designs for any space",
+      "dept.led.desc": "LED and neon lighting that lights up any corner",
+      "dept.decor.desc": "Decor pieces that complete any space",
+      "dept.comingTitle": "This section is coming soon",
+      "dept.comingText": "We're preparing the {name} products, and they'll appear here as soon as they're ready. In the meantime, check out the frames section.",
       "footer.admin": "Admin panel",
 
       "offers.eyebrow": "Opening offers",
@@ -420,6 +480,8 @@
       "home.offers.lead": "Both the original and the discounted price are shown on every piece.",
       "home.cat.eyebrow": "Browse by section",
       "home.cat.lead": "Every section has its own shelf — tap “View all” to see the full collection.",
+      "home.cats.title": "Shop by category",
+      "home.cats.lead": "Pick a category and see all of its designs right away.",
       "home.viewAll": "View all",
       "home.seeMore": "See more",
       "home.showLess": "Show less",
@@ -480,7 +542,8 @@
       "collection.lead": "Every piece arrives framed and ready to hang. Choose the size that fits your space — the price updates instantly.",
       "collection.note": "Prices include the frame",
       "collection.all": "All",
-      "collection.add": "Add",
+      "collection.add": "Add to cart",
+      "collection.from": "From",
       "collection.badge": "Ready to hang",
       "collection.empty": "No pieces in this section yet.",
       "collection.ctaTitle": "Have something else in mind?",
@@ -492,6 +555,19 @@
       "products.price200": "200 EGP",
       "products.price330": "330 EGP",
       "products.noResults": "No results. Try another word.",
+      "products.emptyTitle": "Can't find what you're looking for?",
+      "products.reset": "Clear search and filters",
+      "products.showMore": "Show more",
+      "quick.view": "Quick view",
+      "quick.added": "Added to cart",
+      "products.sortLabel": "Sort by",
+      "products.sortFeatured": "Featured",
+      "products.sortNewest": "Newest",
+      "products.sortName": "Name A–Z",
+      "products.sortPriceAsc": "Price: low to high",
+      "products.sortPriceDesc": "Price: high to low",
+      "products.designOne": "design",
+      "products.designMany": "designs",
 
       "studio.eyebrow": "02 — The Studio",
       "studio.title": "See your photo on the wall before you order.",
@@ -710,7 +786,11 @@
     done: null,
     category: "all",
     search: "",
+    shopLimit: 24,
+    sort: "featured",
     priceFilter: "all",
+    quickId: null,
+    quickSize: null,
     sizeSel: {},
     expandedShelves: {},
     defaultSize: fallbackSize(),
@@ -759,6 +839,28 @@
     return Number(DATA.settings.prices[sz]) || 0;
   }
   function itemPrice(item) { return priceOf(item.size, item.type === "custom" ? null : item.pid); }
+  /* مقاسات أي منتج: لو له sizes خاصة (أعلام، ديكورات...) بتتاخد، وإلا المقاسات العامة من الإعدادات.
+     كده إضافة منتج بمقاس أو سعر مختلف مش محتاجة تعديل كود، بس تزود في catalog.js */
+  function posterSizes(p) {
+    if (p && p.sizes && p.sizes.length) {
+      var own = p.sizes.filter(function (sz) { return priceOf(sz, p.id) > 0; });
+      if (own.length) return own;
+    }
+    return SZ;
+  }
+  function sizeLabel(sz) {
+    return SZL[sz] || ("\u202A" + String(sz).replace("x", "×") + "\u202C");
+  }
+  function selectedSizeFor(p) {
+    var sizes = posterSizes(p);
+    var picked = S.sizeSel[p.id] || S.defaultSize;
+    if (sizes.indexOf(picked) >= 0) return picked;
+    if (sizes.indexOf(fallbackSize()) >= 0) return fallbackSize();
+    return sizes[0];
+  }
+  function designsText(n) {
+    return formatNum(n) + " " + t(n === 1 ? "products.designOne" : "products.designMany");
+  }
   function formatNum(n) { return numberFmt.format(Number(n) || 0); }
   function unit() { return t("collection.unit"); }
   function cartCount() { return S.cart.reduce(function (n, item) { return n + item.qty; }, 0); }
@@ -883,27 +985,34 @@
     var box = $("filters");
     if (!box) return;
     var posters = availablePosters();
-    var cats = DATA.categories.slice();
-    if (S.category !== "all" && !cats.some(function (c) { return c.id === S.category; })) S.category = "all";
-    var html = '<button class="filter" type="button" data-action="filter" data-cat="all" aria-pressed="' + (S.category === "all") + '">' +
-      esc(t("collection.all")) + "<small>" + posters.length + "</small></button>";
+    /* الأقسام اللي فيها منتجات بس — وأي قسم جديد يظهر تلقائيًا أول ما يتحط له منتج في الكتالوج */
+    var cats = DATA.categories.filter(function (c) {
+      return posters.some(function (p) { return p.cat === c.id; });
+    });
+    var pageCat = document.body ? document.body.getAttribute("data-page-cat") : null;
+    if (S.category !== "all" && S.category !== pageCat && !cats.some(function (c) { return c.id === S.category; })) S.category = "all";
+    function chip(catId, label, items) {
+      var thumb = items.length
+        ? '<img class="filter__thumb" src="' + esc(imgSrc(items[0])) + '" alt="" width="56" height="56" loading="lazy" decoding="async">'
+        : "";
+      return '<button class="filter" type="button" data-action="filter" data-cat="' + esc(catId) + '" aria-pressed="' + (S.category === catId) + '">' +
+        thumb + "<span>" + esc(label) + "</span><small>" + items.length + "</small></button>";
+    }
+    var html = chip("all", t("collection.all"), posters);
     cats.forEach(function (c) {
-      var count = posters.filter(function (p) { return p.cat === c.id; }).length;
-      html += '<button class="filter" type="button" data-action="filter" data-cat="' + esc(c.id) + '" aria-pressed="' + (S.category === c.id) + '">' +
-        esc(catName(c)) + "<small>" + count + "</small></button>";
+      html += chip(c.id, catName(c), posters.filter(function (p) { return p.cat === c.id; }));
     });
     box.innerHTML = html;
   }
 
   function sizeButtons(p, selected) {
-    return SZ.map(function (sz) {
-      return '<button class="size-opt" type="button" data-action="size" data-pid="' + esc(p.id) + '" data-size="' + sz + '" aria-pressed="' + (sz === selected) + '">' + SZL[sz] + "</button>";
+    return posterSizes(p).map(function (sz) {
+      return '<button class="size-opt" type="button" data-action="size" data-pid="' + esc(p.id) + '" data-size="' + sz + '" aria-pressed="' + (sz === selected) + '">' + esc(sizeLabel(sz)) + "</button>";
     }).join("");
   }
 
-  function productCard(p) {
-    var selected = S.sizeSel[p.id] || S.defaultSize;
-    if (!validSize(selected)) selected = fallbackSize();
+  function productCard(p, rank) {
+    var selected = selectedSizeFor(p);
     var tag = posterTag(p);
     var desc = S.lang === "en" ? (p.descEn || p.descAr || "") : (p.descAr || p.descEn || "");
     var colors = String(S.lang === "en" ? (p.colorsEn || p.colorsAr || "") : (p.colorsAr || p.colorsEn || "")).split(",").map(function (s) { return s.trim(); }).filter(Boolean);
@@ -912,21 +1021,23 @@
     var nowPrice = priceOf(selected, p.id);
     var oldVal = p.oldPrice && Number(p.oldPrice[selected]);
     var hasOld = Number.isFinite(oldVal) && oldVal > nowPrice;
-    var priceHtml = hasOld
-      ? '<span class="price-old">' + esc(t("card.before")) + " " + formatNum(oldVal) + "</span>" +
-        '<span class="price-now" data-price>' + formatNum(nowPrice) + "</span>" +
-        '<span class="price-save">' + esc(t("card.save")) + " " + formatNum(oldVal - nowPrice) + "</span>"
-      : '<span data-price>' + formatNum(nowPrice) + "</span>";
+    var priceHtml =
+      '<small class="price-from">' + esc(t("collection.from")) + "</small>" +
+      (hasOld ? '<span class="price-old">' + formatNum(oldVal) + "</span>" : "") +
+      '<span class="price-now" data-price>' + formatNum(nowPrice) + "</span>";
     var saveBadge = hasOld
       ? '<span class="product-save-badge">' + esc(t("card.save")) + " " + formatNum(oldVal - nowPrice) + "</span>"
       : "";
+    var rankBadge = rank ? '<span class="product-rank" aria-hidden="true">' + esc(rank) + "</span>" : "";
     return '<article class="product" data-pid="' + esc(p.id) + '">' +
-      '<div class="product-media">' +
+      '<div class="product-media" data-action="quick-view" data-pid="' + esc(p.id) + '" role="button" tabindex="0" aria-label="' + esc(posterName(p)) + '" style="aspect-ratio:' + (p.w || 3) + "/" + (p.h || 4) + '">' +
         '<span class="product-badge">' + esc(sectionLabel || t("collection.badge")) + "</span>" +
         saveBadge +
-        '<div class="product-frame" style="aspect-ratio:' + (p.w || 3) + "/" + (p.h || 4) + '">' +
+        rankBadge +
+        '<div class="product-frame">' +
           '<img src="' + esc(imgSrc(p)) + '" alt="' + esc(posterName(p)) + '" width="' + (p.w || 600) + '" height="' + (p.h || 800) + '" loading="lazy" decoding="async">' +
         "</div>" +
+        '<span class="qv-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>' + esc(t("quick.view")) + '</span>' +
       "</div>" +
       '<div class="product-info">' +
         '<div class="product-title-row"><h3 class="product-title">' + esc(posterName(p)) + "</h3>" +
@@ -937,7 +1048,7 @@
         '<div class="sizes" role="group" aria-label="' + esc(t("studio.size")) + '">' + sizeButtons(p, selected) + "</div>" +
         '<div class="product-buy">' +
           '<span class="product-price' + (hasOld ? " product-price--sale" : "") + '">' + priceHtml + '<small>' + esc(unit()) + "</small></span>" +
-          '<button class="add-btn" type="button" data-action="add" data-pid="' + esc(p.id) + '" aria-label="' + esc(t("collection.add") + " — " + posterName(p)) + '">' +
+          '<button class="add-btn" type="button" data-action="add" data-pid="' + esc(p.id) + '" data-size="' + esc(selected) + '" aria-label="' + esc(t("collection.add") + " — " + posterName(p)) + '">' +
             '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>' +
             "<span>" + esc(t("collection.add")) + "</span>" +
           "</button>" +
@@ -959,16 +1070,34 @@
     "</article>";
   }
 
+  var SORT_OPTS = ["featured", "newest", "name", "priceAsc", "priceDesc"];
+  function sortValue(p) { return priceOf(selectedSizeFor(p), p.id); }
+  function sortPosters(list) {
+    var out = list.slice();
+    if (S.sort === "newest") out.reverse();
+    else if (S.sort === "name") out.sort(function (a, b) { return posterName(a).localeCompare(posterName(b), S.lang === "en" ? "en" : "ar"); });
+    else if (S.sort === "priceAsc") out.sort(function (a, b) { return sortValue(a) - sortValue(b); });
+    else if (S.sort === "priceDesc") out.sort(function (a, b) { return sortValue(b) - sortValue(a); });
+    else out.sort(function (a, b) { return (b.featured ? 1 : 0) - (a.featured ? 1 : 0); });
+    return out;
+  }
+
   function renderProductTools() {
     var box = $("productTools");
     if (!box) return;
-    box.innerHTML = '<input type="search" id="productSearch" placeholder="' + esc(t("products.search")) + '" aria-label="' + esc(t("products.search")) + '" value="' + esc(S.search) + '">' +
-      '<select id="productPrice" aria-label="' + esc(t("products.priceAll")) + '">' +
-        '<option value="all"' + (S.priceFilter === "all" ? " selected" : "") + '>' + esc(t("products.priceAll")) + "</option>" +
-        SZ.map(function (sz) {
-          return '<option value="' + sz + '"' + (S.priceFilter === sz ? " selected" : "") + '>' + esc(SZL[sz] + " — " + formatNum(priceOf(sz)) + " " + unit()) + "</option>";
-        }).join("") +
-      "</select>";
+    var searchIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg>';
+    box.innerHTML =
+      '<div class="tool-search">' + searchIcon +
+        '<input type="search" id="productSearch" placeholder="' + esc(t("products.search")) + '" aria-label="' + esc(t("products.search")) + '" value="' + esc(S.search) + '">' +
+      "</div>" +
+      '<label class="tool-sort"><span>' + esc(t("products.sortLabel")) + "</span>" +
+        '<select id="productSort" aria-label="' + esc(t("products.sortLabel")) + '">' +
+          SORT_OPTS.map(function (key) {
+            return '<option value="' + key + '"' + (S.sort === key ? " selected" : "") + ">" + esc(t("products.sort" + key.charAt(0).toUpperCase() + key.slice(1))) + "</option>";
+          }).join("") +
+        "</select>" +
+      "</label>" +
+      '<span class="shop-count" id="shopCount" aria-live="polite"></span>';
   }
 
   function renderProducts() {
@@ -977,15 +1106,44 @@
     var q = S.search.trim().toLowerCase();
     var list = availablePosters().filter(function (p) {
       if (S.category !== "all" && p.cat !== S.category) return false;
-      var selectedSize = S.sizeSel[p.id] || S.defaultSize;
+      var selectedSize = selectedSizeFor(p);
       if (S.priceFilter !== "all" && selectedSize !== S.priceFilter) return false;
       if (!q) return true;
       var cat = DATA.categories.filter(function (c) { return c.id === p.cat; })[0];
       var hay = [p.ar, p.en, p.tagAr, p.tagEn, p.descAr, p.descEn, cat ? cat.ar : "", cat ? cat.en : ""].join(" ").toLowerCase();
       return hay.indexOf(q) >= 0;
     });
-    var emptyMsg = q ? t("products.noResults") : t("collection.empty");
-    box.innerHTML = (list.length ? list.map(function (p) { return productCard(p); }).join("") : '<p class="lead">' + esc(emptyMsg) + "</p>") + ctaCard();
+    list = sortPosters(list);
+    var countEl = $("shopCount");
+    if (countEl) countEl.textContent = designsText(list.length);
+    if (!list.length) {
+      var onDeptPage = document.body && document.body.getAttribute("data-category-page") === "1";
+      if (onDeptPage) {
+        var deptId = currentDept();
+        var deptCat = DATA.categories.filter(function (c) { return c.id === deptId; })[0];
+        var deptName = deptCat ? catName(deptCat) : t("nav." + deptId);
+        box.innerHTML = '<div class="products-empty">' +
+          "<h3>" + esc(t("dept.comingTitle")) + "</h3>" +
+          '<p class="lead">' + esc(t("dept.comingText").replace("{name}", deptName)) + "</p>" +
+          '<a class="btn btn--accent btn--small" href="frames.html">' + esc(t("nav.frames")) + ARROW + "</a> " +
+          '<button class="btn btn--outline btn--small" type="button" data-action="reset-shop">' + esc(t("products.reset")) + "</button>" +
+        "</div>";
+        return;
+      }
+      box.innerHTML = '<div class="products-empty">' +
+        "<h3>" + esc(t("products.emptyTitle")) + "</h3>" +
+        '<p class="lead">' + esc(t("products.noResults")) + "</p>" +
+        '<button class="btn btn--outline btn--small" type="button" data-action="reset-shop">' + esc(t("products.reset")) + "</button>" +
+      "</div>";
+      return;
+    }
+    var visible = list.slice(0, S.shopLimit);
+    var remaining = list.length - visible.length;
+    box.innerHTML = visible.map(function (p) { return productCard(p); }).join("") +
+      (remaining > 0
+        ? '<div class="shop-more"><button class="btn btn--outline" type="button" data-action="shop-more">' + esc(t("products.showMore")) + "<small>(" + formatNum(remaining) + ")</small></button></div>"
+        : "") +
+      ctaCard();
   }
 
   /* ---------- homepage shelves: small previews -> big images on See more ---------- */
@@ -1027,34 +1185,57 @@
   function renderHomeShelves() {
     var posters = availablePosters();
 
+    /* الأكثر مبيعاً: سكة أفقية مرقّمة، كلها باينة في سكرول جانبي واحد */
     var bestBox = $("bestSellersGrid");
     if (bestBox) {
       var best = posters.filter(function (p) { return p.featured; });
-      var bestView = shelfContent("best", best, "products.html", "bestSellersGrid", true);
-      bestBox.className = bestView.gridClass;
-      bestBox.innerHTML = best.length ? bestView.cards : bestView.empty;
-      setShelfAside("bestShelfAside", bestView.link);
+      bestBox.className = "products best-rail";
+      bestBox.innerHTML = best.length
+        ? best.map(function (p, i) { return productCard(p, i + 1); }).join("")
+        : '<p class="lead shelf-empty">' + esc(t("collection.empty")) + "</p>";
+      setShelfAside("bestShelfAside", '<a class="text-link" href="products.html"><span>' + esc(t("offers.all")) + "</span>" + ARROW + "</a>");
     }
 
+    /* تسوّق حسب الفئة: كروت للأقسام اللي فيها منتجات بس.
+       أي قسم جديد (أعلام، ديكور...) يظهر هنا تلقائيًا أول ما يتحط له منتج،
+       وصفحته بتفتح من category.html?cat=المعرف بتاعه من غير أي ملف جديد. */
     var catBox = $("homeCategories");
     if (!catBox) return;
-    catBox.innerHTML = DATA.categories.map(function (c) {
-      var items = posters.filter(function (p) { return p.cat === c.id; });
-      var view = shelfContent(c.id, items, "products.html?cat=" + encodeURIComponent(c.id));
-      return '<section class="section section--shelf shelf" id="shelf-' + esc(c.id) + '">' +
-        '<div class="container">' +
-          '<div class="collection-head">' +
-            "<div>" +
-              '<p class="eyebrow">' + esc(t("home.cat.eyebrow")) + "</p>" +
-              "<h2>" + esc(catName(c)) + "</h2>" +
-              '<p class="lead">' + esc(t("home.cat.lead")) + "</p>" +
-            "</div>" +
-            '<div class="section-head__aside">' + view.link + "</div>" +
+    var cats = DATA.categories.filter(function (c) {
+      return posters.some(function (p) { return p.cat === c.id; });
+    });
+    if (!cats.length) { catBox.innerHTML = ""; return; }
+    /* صفحة الأعلام flags.html موجودة قبل منتجاتها: كارت «قريبًا» بيظهر لحد ما تتضاف منتجات الأعلام للكتالوج، بعدها الكارت الطبيعي بياخد مكانه من اللوب فوق */
+    var hasFlags = cats.some(function (c) { return c.id === "flags"; });
+    var flagsTile = hasFlags ? "" :
+      '<a class="cat-tile" href="flags.html">' +
+        '<span class="cat-tile__media cat-tile__media--empty"><span class="cat-tile__soon">' + esc(t("nav.flags")) + "</span></span>" +
+        '<span class="cat-tile__body"><b>' + esc(t("nav.flags")) + "</b><small>" + esc(t("home.flags.soon")) + "</small></span>" +
+        '<span class="cat-tile__arrow" aria-hidden="true">' + ARROW + "</span>" +
+      "</a>";
+    catBox.innerHTML = '<section class="section section--shelf shelf" id="shopCategories">' +
+      '<div class="container">' +
+        '<div class="collection-head">' +
+          "<div>" +
+            '<p class="eyebrow">' + esc(t("home.cat.eyebrow")) + "</p>" +
+            "<h2>" + esc(t("home.cats.title")) + "</h2>" +
+            '<p class="lead">' + esc(t("home.cats.lead")) + "</p>" +
           "</div>" +
-          '<div class="shelf-products">' + view.grid + "</div>" +
+          '<div class="section-head__aside"><a class="text-link" href="products.html"><span>' + esc(t("home.viewAll")) + "</span>" + ARROW + "</a></div>" +
         "</div>" +
-      "</section>";
-    }).join("");
+        '<div class="cat-tiles">' + cats.map(function (c) {
+          var items = posters.filter(function (p) { return p.cat === c.id; });
+          var thumbs = items.slice(0, 3).map(function (p) {
+            return '<img src="' + esc(imgSrc(p)) + '" alt="" width="300" height="330" loading="lazy" decoding="async">';
+          }).join("");
+          return '<a class="cat-tile" href="category.html?cat=' + encodeURIComponent(c.id) + '">' +
+            '<span class="cat-tile__media">' + thumbs + "</span>" +
+            '<span class="cat-tile__body"><b>' + esc(catName(c)) + "</b><small>" + esc(designsText(items.length)) + "</small></span>" +
+            '<span class="cat-tile__arrow" aria-hidden="true">' + ARROW + "</span>" +
+          "</a>";
+        }).join("") + flagsTile + "</div>" +
+      "</div>" +
+    "</section>";
   }
 
   function renderAllProducts() {
@@ -1064,6 +1245,7 @@
 
   function setCategory(cat) {
     S.category = cat;
+    S.shopLimit = 24;
     $$("#filters .filter").forEach(function (btn) {
       btn.setAttribute("aria-pressed", String(btn.getAttribute("data-cat") === cat));
     });
@@ -1071,14 +1253,14 @@
   }
 
   function updateProductSize(pid, size) {
-    if (!validSize(size)) return;
-    S.sizeSel[pid] = size;
     var p = posterById(pid);
-    if (!p) return;
+    if (!p || posterSizes(p).indexOf(size) < 0) return;
+    S.sizeSel[pid] = size;
     $$(".product").forEach(function (card) {
       if (card.getAttribute("data-pid") !== pid) return;
+      var rankEl = card.querySelector(".product-rank");
       var holder = document.createElement("div");
-      holder.innerHTML = productCard(p);
+      holder.innerHTML = productCard(p, rankEl ? rankEl.textContent : null);
       card.replaceWith(holder.firstChild);
     });
   }
@@ -1315,7 +1497,7 @@
   function addPoster(pid, size) {
     var p = posterById(pid);
     if (!p) return;
-    if (!validSize(size)) size = fallbackSize();
+    if (!size || posterSizes(p).indexOf(size) < 0) size = selectedSizeFor(p);
     var found = S.cart.filter(function (item) {
       return item.type === "poster" && item.pid === pid && item.size === size;
     })[0];
@@ -1348,7 +1530,7 @@
       return { name: t("cart.custom"), sub: sub, thumb: item.url };
     }
     var p = posterById(item.pid);
-    return { name: p ? posterName(p) : item.pid, sub: SZL[item.size], thumb: p ? imgSrc(p) : "" };
+    return { name: p ? posterName(p) : item.pid, sub: sizeLabel(item.size), thumb: p ? imgSrc(p) : "" };
   }
 
   function cartLine(item, index) {
@@ -1511,7 +1693,99 @@
   }
 
   function syncLock() {
-    document.body.classList.toggle("no-scroll", S.cartOpen || S.menuOpen);
+    document.body.classList.toggle("no-scroll", S.cartOpen || S.menuOpen || !!S.quickId);
+  }
+
+  function ensureQuickView() {
+    var wrap = $("quickView");
+    if (wrap) return wrap;
+    wrap = document.createElement("div");
+    wrap.className = "qv-wrap";
+    wrap.id = "quickView";
+    wrap.setAttribute("aria-hidden", "true");
+    document.body.appendChild(wrap);
+    return wrap;
+  }
+
+  function renderQuickView() {
+    var wrap = ensureQuickView();
+    if (!S.quickId) { wrap.innerHTML = ""; return; }
+    var p = posterById(S.quickId);
+    if (!p) { S.quickId = null; wrap.innerHTML = ""; return; }
+    var selected = S.quickSize || selectedSizeFor(p);
+    S.quickSize = selected;
+    var pcat = DATA.categories.filter(function (c) { return c.id === p.cat; })[0];
+    var sectionLabel = pcat ? (S.lang === "en" ? (pcat.en || pcat.ar) : (pcat.ar || pcat.en)) : "";
+    var desc = S.lang === "en" ? (p.descEn || p.descAr || "") : (p.descAr || p.descEn || "");
+    var colors = String(S.lang === "en" ? (p.colorsEn || p.colorsAr || "") : (p.colorsAr || p.colorsEn || "")).split(",").map(function (s) { return s.trim(); }).filter(Boolean);
+    var nowPrice = priceOf(selected, p.id);
+    var oldVal = p.oldPrice && Number(p.oldPrice[selected]);
+    var hasOld = Number.isFinite(oldVal) && oldVal > nowPrice;
+    var priceHtml = '<small class="price-from">' + esc(t("collection.from")) + "</small>" +
+      (hasOld ? '<span class="price-old">' + formatNum(oldVal) + "</span>" : "") +
+      '<span class="price-now" data-qv-price>' + formatNum(nowPrice) + "</span>";
+    wrap.innerHTML =
+      '<div class="qv-overlay" data-action="close-quick"></div>' +
+      '<aside class="qv-panel" role="dialog" aria-modal="true" aria-labelledby="qvTitle">' +
+        '<button class="qv-close" type="button" data-action="close-quick" aria-label="' + esc(t("cart.close")) + '">' + CLOSE + '</button>' +
+        '<div class="qv-media" style="aspect-ratio:' + (p.w || 3) + "/" + (p.h || 4) + '">' +
+          '<div class="product-frame qv-frame">' +
+            '<img src="' + esc(imgSrc(p)) + '" alt="' + esc(posterName(p)) + '" width="' + (p.w || 600) + '" height="' + (p.h || 800) + '" decoding="async">' +
+          '</div>' +
+        '</div>' +
+        '<div class="qv-body">' +
+          '<p class="eyebrow qv-eyebrow">' + esc(sectionLabel || t("collection.badge")) + '</p>' +
+          '<h3 class="qv-title" id="qvTitle">' + esc(posterName(p)) + '</h3>' +
+          (desc ? '<p class="qv-desc">' + esc(desc) + '</p>' : '') +
+          (colors.length ? '<div class="product-options qv-colors">' + colors.map(function (c) { return "<i>" + esc(c) + "</i>"; }).join("") + '</div>' : '') +
+          '<p class="qv-label">' + esc(t("studio.size")) + '</p>' +
+          '<div class="sizes qv-sizes" role="group" aria-label="' + esc(t("studio.size")) + '">' +
+            posterSizes(p).map(function (sz) {
+              var active = sz === selected;
+              var label = S.lang === "en" ? "Size " + sz : "مقاس " + sz;
+              return '<button class="size-btn' + (active ? " active" : "") + '" type="button" data-action="qv-size" data-pid="' + esc(p.id) + '" data-size="' + esc(sz) + '" aria-pressed="' + (active ? "true" : "false") + '" aria-label="' + esc(label) + '">' + esc(sz) + '</button>';
+            }).join("") +
+          '</div>' +
+          '<div class="qv-buy">' +
+            '<span class="product-price' + (hasOld ? " product-price--sale" : "") + '">' + priceHtml + '<small>' + esc(unit()) + '</small></span>' +
+            '<button class="add-btn qv-add" type="button" data-action="qv-add" data-pid="' + esc(p.id) + '">' +
+              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>' +
+              '<span>' + esc(t("collection.add")) + '</span>' +
+            '</button>' +
+          '</div>' +
+        '</div>' +
+      '</aside>';
+  }
+
+  function openQuickView(pid) {
+    var p = posterById(pid);
+    if (!p) return;
+    if (S.menuOpen) closeMenu();
+    S.quickId = pid;
+    S.quickSize = selectedSizeFor(p);
+    S.lastFocus = document.activeElement;
+    renderQuickView();
+    var wrap = ensureQuickView();
+    wrap.setAttribute("aria-hidden", "false");
+    wrap.classList.add("open");
+    syncLock();
+    setTimeout(function () {
+      var close = wrap.querySelector(".qv-close");
+      if (close) close.focus();
+    }, 60);
+  }
+
+  function closeQuickView() {
+    var wrap = $("quickView");
+    if (!wrap) return;
+    S.quickId = null;
+    S.quickSize = null;
+    wrap.classList.remove("open");
+    wrap.setAttribute("aria-hidden", "true");
+    syncLock();
+    if (S.lastFocus && document.body.contains(S.lastFocus)) {
+      try { S.lastFocus.focus(); } catch (e) { /* noop */ }
+    }
   }
 
   function openCart() {
@@ -1761,6 +2035,71 @@
   }
 
   /* ---------- language and static copy ---------- */
+  /* لينكات صفحات الأقسام (أعلام، ليد، ديكور) في الهيدر والفوتر وقائمة الموبايل — بتتضاف مرة واحدة لكل مكان، ولو الصفحة فيها اللينك أصلًا بتتخطى */
+  var DEPT_LINKS = [
+    { href: "flags.html", key: "nav.flags" },
+    { href: "led.html", key: "nav.led" },
+    { href: "decor.html", key: "nav.decor" }
+  ];
+  function injectDeptLinks() {
+    var containers = [];
+    var mainNav = document.querySelector(".main-nav");
+    if (mainNav) containers.push(mainNav);
+    var menuNav = document.querySelector(".mobile-menu__nav");
+    if (menuNav) containers.push(menuNav);
+    var firstCol = document.querySelector(".footer-col");
+    if (firstCol) containers.push(firstCol);
+    containers.forEach(function (box) {
+      DEPT_LINKS.forEach(function (link) {
+        if (box.querySelector('a[href="' + link.href + '"]')) return;
+        var a = document.createElement("a");
+        a.setAttribute("href", link.href);
+        a.setAttribute("data-i18n", link.key);
+        a.textContent = t(link.key);
+        box.appendChild(a);
+      });
+    });
+  }
+
+  /* شريط الأقسام تحت الهيدر: العميل شايف هو في أنهي قسم، ويقدر يتنقل بين الأقسام الأربعة */
+  var DEPT_ICONS = {
+    frames: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"></rect><path d="M12 4v16"></path></svg>',
+    flags: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"></path><path d="M5 4h13l-3 4 3 4H5"></path></svg>',
+    led: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10.5 21h3"></path><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.3 1.1 2.2h5c.1-.9.5-1.7 1.1-2.2A6 6 0 0 0 12 3z"></path></svg>',
+    decor: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"></path><path d="M3 13a2 2 0 0 1 4 0v1h10v-1a2 2 0 0 1 4 0v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3z"></path><path d="M5 19v1.5M19 19v1.5"></path></svg>',
+    "home-decor": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"></path><path d="M3 13a2 2 0 0 1 4 0v1h10v-1a2 2 0 0 1 4 0v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3z"></path><path d="M5 19v1.5M19 19v1.5"></path></svg>'
+  };
+  var DEPT_LIST = [
+    { id: "frames", href: "frames.html", key: "nav.frames" },
+    { id: "flags", href: "flags.html", key: "nav.flags" },
+    { id: "led", href: "led.html", key: "nav.led" },
+    { id: "home-decor", href: "decor.html", key: "nav.decor" }
+  ];
+  function currentDept() {
+    var pageCat = document.body ? document.body.getAttribute("data-page-cat") : null;
+    if (pageCat) return pageCat;
+    var path = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
+    if (path === "frames.html" || path === "products.html" || path === "category.html") return "frames";
+    if (path === "flags.html") return "flags";
+    if (path === "led.html") return "led";
+    if (path === "decor.html") return "home-decor";
+    return "";
+  }
+  function renderDeptSwitch() {
+    var box = $("deptSwitch");
+    if (!box) return;
+    var active = currentDept();
+    var posters = availablePosters();
+    box.innerHTML = '<span class="dept-switch__label">' + esc(t("dept.switch")) + "</span>" +
+      DEPT_LIST.map(function (d) {
+        var count = d.id === "frames" ? posters.length : posters.filter(function (p) { return p.cat === d.id; }).length;
+        var status = count > 0 ? designsText(count) : t("dept.soon");
+        return '<a class="dept-switch__link' + (d.id === active ? " is-active" : "") + '"' +
+          (d.id === active ? ' aria-current="page"' : "") +
+          ' href="' + d.href + '">' + DEPT_ICONS[d.id] + "<span>" + esc(t(d.key)) + "</span><small>" + esc(status) + "</small></a>";
+      }).join("");
+  }
+
   function applyLanguage() {
     var dict = I18N[S.lang] || I18N.ar;
     document.documentElement.setAttribute("lang", S.lang);
@@ -1811,11 +2150,15 @@
     var sizesStat = document.querySelector(".hero-stat b");
     if (sizesStat && sizesStat !== statDesigns) sizesStat.textContent = SZ.length;
     renderAnnounce();
+    injectDeptLinks();
+    renderDeptSwitch();
     renderProductTools();
     renderFilters();
     renderAllProducts();
+    renderCategoryPage();
     renderSizes();
     renderStudio();
+    if (S.quickId) renderQuickView();
     if (S.cartOpen) renderCart();
     refreshWaLinks();
   }
@@ -1902,7 +2245,13 @@
       } else if (action === "close-menu") {
         closeMenu();
       } else if (action === "filter") {
-        setCategory(el.getAttribute("data-cat"));
+        var filterCat = el.getAttribute("data-cat");
+        /* في صفحة القسم: كل قسم له صفحته، فالنقر بينقل لصفحة القسم التاني */
+        if (document.body.getAttribute("data-category-page") === "1") {
+          window.location.href = filterCat === "all" ? "products.html" : "category.html?cat=" + encodeURIComponent(filterCat);
+          return;
+        }
+        setCategory(filterCat);
       } else if (action === "see-more") {
         var moreKey = el.getAttribute("data-shelf");
         if (!moreKey) return;
@@ -1912,9 +2261,37 @@
         if (nextMore) nextMore.focus();
       } else if (action === "size") {
         updateProductSize(el.getAttribute("data-pid"), el.getAttribute("data-size"));
+      } else if (action === "shop-more") {
+        S.shopLimit += 24;
+        renderProducts();
+      } else if (action === "reset-shop") {
+        S.search = "";
+        S.shopLimit = 24;
+        if (document.body.getAttribute("data-category-page") !== "1") S.category = "all";
+        S.priceFilter = "all";
+        S.sort = "featured";
+        renderFilters();
+        renderProductTools();
+        renderAllProducts();
+        var searchInput = $("productSearch");
+        if (searchInput) searchInput.focus();
       } else if (action === "add") {
         var pid = el.getAttribute("data-pid");
-        addPoster(pid, S.sizeSel[pid] || S.defaultSize);
+        addPoster(pid, el.getAttribute("data-size") || S.sizeSel[pid] || S.defaultSize);
+      } else if (action === "quick-view") {
+        openQuickView(el.getAttribute("data-pid"));
+      } else if (action === "close-quick") {
+        closeQuickView();
+      } else if (action === "qv-size") {
+        var qpid = el.getAttribute("data-pid");
+        S.quickSize = el.getAttribute("data-size");
+        renderQuickView();
+        var qbtn = document.querySelector('.qv-sizes [data-size="' + CSS.escape(S.quickSize) + '"]');
+        if (qbtn) qbtn.focus();
+      } else if (action === "qv-add") {
+        var qaddPid = el.getAttribute("data-pid");
+        addPoster(qaddPid, S.quickSize || selectedSizeFor(posterById(qaddPid) || {}));
+        closeQuickView();
       } else if (action === "pick-size") {
         pickSize(el.getAttribute("data-size"));
       } else if (action === "add-custom") {
@@ -1978,6 +2355,7 @@
       var el = e.target;
       if (el.id === "productSearch") {
         S.search = el.value;
+        S.shopLimit = 24;
         renderAllProducts();
       }
       if (el.matches('[data-bind="form"]')) {
@@ -1988,13 +2366,10 @@
 
     document.addEventListener("change", function (e) {
       var el = e.target;
-      if (el.id === "productPrice") {
-        S.priceFilter = el.value;
-        if (validSize(S.priceFilter)) {
-          S.defaultSize = S.priceFilter;
-          DATA.posters.forEach(function (p) { S.sizeSel[p.id] = S.priceFilter; });
-        }
-        renderAllProducts();
+      if (el.id === "productSort") {
+        S.sort = SORT_OPTS.indexOf(el.value) >= 0 ? el.value : "featured";
+        S.shopLimit = 24;
+        renderProducts();
         return;
       }
       if (el.matches("[data-studio]")) {
@@ -2021,7 +2396,16 @@
     });
 
     document.addEventListener("keydown", function (e) {
+      if ((e.key === "Enter" || e.key === " ") && !e.target.closest("button, a, input, select, textarea")) {
+        var qv = e.target.closest('[data-action="quick-view"]');
+        if (qv) { e.preventDefault(); openQuickView(qv.getAttribute("data-pid")); return; }
+      }
       if (e.key === "Escape") {
+        if (S.quickId) {
+          e.preventDefault();
+          closeQuickView();
+          return;
+        }
         if (S.cartOpen) {
           e.preventDefault();
           closeCart();
@@ -2034,7 +2418,7 @@
         }
       }
       if (e.key !== "Tab") return;
-      var container = S.cartOpen ? document.querySelector(".cart-drawer") : (S.menuOpen ? $("mobileMenu") : null);
+      var container = S.quickId ? document.querySelector(".qv-panel") : (S.cartOpen ? document.querySelector(".cart-drawer") : (S.menuOpen ? $("mobileMenu") : null));
       if (!container) return;
       var focusables = $$('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])', container).filter(function (el) {
         return el.getClientRects().length > 0;
@@ -2106,10 +2490,32 @@
     }
   }
 
+  /* صفحة قسم واحدة (category.html): العنوان والوصف بيتبدلوا حسب القسم اللي في اللينك ?cat=
+     القسم بييجي من الكتالوج، فأي ديكور جديد (أعلام...) له صفحة فورًا من غير ملف جديد */
+  function renderCategoryPage() {
+    if (!document.body || document.body.getAttribute("data-category-page") !== "1") return;
+    var cat = DATA.categories.filter(function (c) { return c.id === S.category; })[0];
+    /* القسم لسه ما اتضافش للكتالوج (زي الأعلام حاليًا): سيب عنوان الصفحة الثابت زي ما هو في الـ HTML */
+    if (!cat) return;
+    var titleEl = $("categoryPageTitle");
+    var leadEl = $("categoryPageLead");
+    var eyebrowEl = $("categoryPageEyebrow");
+    var heading = catName(cat);
+    if (titleEl) titleEl.textContent = heading;
+    if (leadEl) leadEl.textContent = t("home.cats.lead");
+    if (eyebrowEl) eyebrowEl.textContent = catName(cat);
+    document.title = heading + " | VYBE";
+    var meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute("content", heading + " — " + t("home.cats.lead"));
+  }
+
   function initCategoryFromUrl() {
     try {
       var cat = new URLSearchParams(window.location.search).get("cat");
-      if (cat && DATA.categories.some(function (c) { return c.id === cat; })) S.category = cat;
+      var pageCat = document.body ? document.body.getAttribute("data-page-cat") : null;
+      if (!cat) cat = pageCat;
+      var known = DATA.categories.some(function (c) { return c.id === cat; });
+      if (cat && (known || pageCat === cat)) S.category = cat;
     } catch (e) { /* old browsers: ignore */ }
   }
 
